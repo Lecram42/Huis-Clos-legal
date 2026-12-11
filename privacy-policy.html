@@ -28,7 +28,7 @@
 <body>
 <div class="wrap">
   <h1>Huis Clos — Confidentialité</h1>
-  <p class="meta">Dernière mise à jour / Last updated : 8 décembre 2026 / December 8, 2026 — Éditeur / Publisher : Huis Clos</p>
+  <p class="meta">Dernière mise à jour / Last updated : 11 décembre 2026 / December 11, 2026 — Éditeur / Publisher : Huis Clos</p>
   <div class="lang-nav"><a href="#fr">Français</a><a href="#en">English</a><a href="#es">Español</a></div>
 
   <section id="fr">
@@ -37,18 +37,25 @@
     <h3>Ce qui reste sur ton téléphone</h3>
     <ul>
       <li><strong>L’audio de tes réunions</strong> (micro), enregistré dans l’app jusqu’à ce que tu le supprimes.</li>
-      <li><strong>Le texte transcrit</strong>, les noms que tu donnes aux voix, tes corrections et tes réglages.</li>
-      <li>La transcription et la séparation des voix sont calculées <strong>sur l’appareil</strong> (reconnaissance vocale d’Apple intégrée à iOS, modèles FluidAudio). Aucun audio ni texte n’est envoyé à un serveur, ni au nôtre (nous n’en avons pas), ni à Apple, ni à un tiers.</li>
+      <li><strong>Le texte transcrit</strong>, les noms que tu donnes aux voix, tes corrections, ton lexique, tes catégories et tes réglages.</li>
+      <li><strong>Les photos</strong> que tu prends pendant une réunion (tableau, slide), et les fichiers audio que tu importes.</li>
+      <li>La transcription, la séparation des voix, le résumé, les tâches, les chapitres, le climat et la traduction sont calculés <strong>sur l’appareil</strong> (reconnaissance vocale, Apple Intelligence et traduction d’Apple intégrées à iOS, modèles FluidAudio). Aucun audio, texte ni photo n’est envoyé à un serveur, ni au nôtre (nous n’en avons pas), ni à Apple, ni à un tiers.</li>
+      <li>Le climat est estimé à partir du <strong>texte seul</strong>, jamais à partir de la voix.</li>
       <li>Ces données sont <strong>exclues des sauvegardes iCloud</strong>. Supprimer l’app les efface.</li>
     </ul>
     <h3>Empreintes vocales (option « Voix connues »)</h3>
     <p>Si tu actives cette option (désactivée par défaut), l’app garde une empreinte numérique de chaque voix que tu nommes, pour te proposer son nom à la réunion suivante. Une telle empreinte est une <strong>donnée biométrique</strong> au sens du RGPD. Elle reste sur ton téléphone, n’est jamais exportée ni partagée, et se supprime à tout moment dans Réglages › Voix connues (une par une, ou toutes). Pense à demander l’accord des personnes concernées avant de nommer leur voix.</p>
     <h3>Connexion réseau</h3>
-    <p>Le seul usage du réseau est le <strong>téléchargement des modèles</strong> au premier lancement : le modèle de langue d’Apple (via iOS) et les modèles de séparation des voix (hébergés sur Hugging Face). Ces téléchargements ne contiennent aucune donnée te concernant ; comme toute requête Internet, ils exposent ton adresse IP au serveur qui les fournit.</p>
+    <p>Le seul usage du réseau est le <strong>téléchargement des modèles</strong> au premier lancement : le modèle de langue d’Apple (via iOS) et les modèles de séparation des voix (hébergés sur Hugging Face), puis, si tu traduis une réunion, les langues de traduction d’Apple (via iOS). Ces téléchargements ne contiennent aucune donnée te concernant ; comme toute requête Internet, ils exposent ton adresse IP au serveur qui les fournit.</p>
     <h3>Partage</h3>
-    <p>Quand tu copies, partages ou envoies une transcription (presse-papiers, mail, feuille de partage vers une autre app comme Claude, ChatGPT ou Notes), c’est toi qui choisis le destinataire. Le traitement par cette autre app relève de sa propre politique de confidentialité.</p>
+    <p>Quand tu copies, partages ou envoies une transcription, un résumé ou l’audio (presse-papiers, mail, feuille de partage vers une autre app comme Claude, ChatGPT, Messages, WhatsApp ou Notes), c’est toi qui choisis le destinataire. Le traitement par cette autre app relève de sa propre politique de confidentialité. De même, les tâches que tu ajoutes à Rappels et les évènements que tu crées dans Calendrier sont gérés par ces apps d’Apple (et synchronisés selon tes réglages iCloud).</p>
     <h3>Autorisations</h3>
-    <ul><li><strong>Micro</strong> : pour enregistrer tes réunions. Il n’est utilisé que pendant un enregistrement que tu lances.</li></ul>
+    <ul>
+      <li><strong>Micro</strong> : pour enregistrer tes réunions. Il n’est utilisé que pendant un enregistrement que tu lances.</li>
+      <li><strong>Appareil photo</strong> : seulement quand tu prends une photo pendant une réunion.</li>
+      <li><strong>Face ID</strong> : si tu actives le verrouillage. L’app ne reçoit que la réponse « confirmé » ou non, jamais ton visage.</li>
+      <li><strong>Rappels</strong> et <strong>Calendrier</strong> : seulement quand tu ajoutes des tâches ou la prochaine réunion.</li>
+    </ul>
     <h3>Enfants</h3>
     <p>L’app ne s’adresse pas spécifiquement aux enfants et ne collecte aucune donnée, y compris les leurs.</p>
     <h3>Tes droits</h3>
@@ -62,18 +69,25 @@
     <h3>What stays on your phone</h3>
     <ul>
       <li><strong>Your meeting audio</strong> (microphone), kept in the app until you delete it.</li>
-      <li><strong>The transcript</strong>, the names you give to voices, your edits and settings.</li>
-      <li>Transcription and speaker separation run <strong>on the device</strong> (Apple’s built-in speech recognition, FluidAudio models). No audio or text is sent to any server: not ours (we have none), not Apple’s, not a third party’s.</li>
+      <li><strong>The transcript</strong>, the names you give to voices, your edits, your lexicon, categories and settings.</li>
+      <li><strong>Photos</strong> you take during a meeting (whiteboard, slide), and audio files you import.</li>
+      <li>Transcription, speaker separation, summary, tasks, chapters, climate and translation run <strong>on the device</strong> (Apple’s built-in speech recognition, Apple Intelligence and translation, FluidAudio models). No audio, text or photo is sent to any server: not ours (we have none), not Apple’s, not a third party’s.</li>
+      <li>The climate is estimated from the <strong>text only</strong>, never from the voice.</li>
       <li>This data is <strong>excluded from iCloud backups</strong>. Deleting the app erases it.</li>
     </ul>
     <h3>Voice prints (“Known voices” option)</h3>
     <p>If you turn this option on (off by default), the app keeps a numeric voice print of each voice you name, to suggest the name in your next meeting. Such a print is <strong>biometric data</strong> under the GDPR. It stays on your phone, is never exported or shared, and can be deleted at any time in Settings › Known voices (one by one or all at once). Ask the people concerned before naming their voice.</p>
     <h3>Network</h3>
-    <p>The only network use is <strong>downloading the models</strong> on first launch: Apple’s language model (through iOS) and the speaker separation models (hosted on Hugging Face). These downloads carry no data about you; like any Internet request, they expose your IP address to the server that provides them.</p>
+    <p>The only network use is <strong>downloading the models</strong> on first launch: Apple’s language model (through iOS) and the speaker separation models (hosted on Hugging Face), then, if you translate a meeting, Apple’s translation languages (through iOS). These downloads carry no data about you; like any Internet request, they expose your IP address to the server that provides them.</p>
     <h3>Sharing</h3>
-    <p>When you copy, share or email a transcript (clipboard, mail, share sheet to another app such as Claude, ChatGPT or Notes), you choose the recipient. That app’s own privacy policy then applies.</p>
+    <p>When you copy, share or send a transcript, a summary or the audio (clipboard, mail, share sheet to another app such as Claude, ChatGPT, Messages, WhatsApp or Notes), you choose the recipient. That app’s own privacy policy then applies. Likewise, tasks you add to Reminders and events you create in Calendar are handled by those Apple apps (and synced according to your iCloud settings).</p>
     <h3>Permissions</h3>
-    <ul><li><strong>Microphone</strong>: to record your meetings, only during a recording you start.</li></ul>
+    <ul>
+      <li><strong>Microphone</strong>: to record your meetings, only during a recording you start.</li>
+      <li><strong>Camera</strong>: only when you take a photo during a meeting.</li>
+      <li><strong>Face ID</strong>: if you turn the lock on. The app only gets a yes or no answer, never your face.</li>
+      <li><strong>Reminders</strong> and <strong>Calendar</strong>: only when you add tasks or the next meeting.</li>
+    </ul>
     <h3>Children</h3>
     <p>The app is not directed at children and collects no data, theirs included.</p>
     <h3>Your rights</h3>
@@ -87,18 +101,25 @@
     <h3>Lo que se queda en tu teléfono</h3>
     <ul>
       <li><strong>El audio de tus reuniones</strong> (micrófono), guardado en la app hasta que lo borres.</li>
-      <li><strong>La transcripción</strong>, los nombres que das a las voces, tus correcciones y ajustes.</li>
-      <li>La transcripción y la separación de voces se calculan <strong>en el dispositivo</strong> (reconocimiento de voz integrado de Apple, modelos FluidAudio). Ningún audio ni texto se envía a un servidor: ni al nuestro (no tenemos), ni a Apple, ni a terceros.</li>
+      <li><strong>La transcripción</strong>, los nombres que das a las voces, tus correcciones, tu léxico, categorías y ajustes.</li>
+      <li><strong>Las fotos</strong> que tomas durante una reunión (pizarra, diapositiva) y los archivos de audio que importas.</li>
+      <li>La transcripción, la separación de voces, el resumen, las tareas, los capítulos, el clima y la traducción se calculan <strong>en el dispositivo</strong> (reconocimiento de voz, Apple Intelligence y traducción de Apple integrados en iOS, modelos FluidAudio). Ningún audio, texto ni foto se envía a un servidor: ni al nuestro (no tenemos), ni a Apple, ni a terceros.</li>
+      <li>El clima se estima a partir del <strong>texto solo</strong>, nunca de la voz.</li>
       <li>Estos datos están <strong>excluidos de las copias de iCloud</strong>. Borrar la app los elimina.</li>
     </ul>
     <h3>Huellas de voz (opción «Voces conocidas»)</h3>
     <p>Si activas esta opción (desactivada por defecto), la app guarda una huella numérica de cada voz que nombras, para proponerte el nombre en la siguiente reunión. Es un <strong>dato biométrico</strong> según el RGPD. Se queda en tu teléfono, nunca se exporta ni se comparte, y puedes borrarla en cualquier momento en Ajustes › Voces conocidas. Pide permiso a las personas antes de nombrar su voz.</p>
     <h3>Red</h3>
-    <p>El único uso de la red es la <strong>descarga de los modelos</strong> en el primer inicio: el modelo de idioma de Apple (a través de iOS) y los modelos de separación de voces (alojados en Hugging Face). No contienen ningún dato sobre ti; como toda petición a Internet, exponen tu dirección IP al servidor que los sirve.</p>
+    <p>El único uso de la red es la <strong>descarga de los modelos</strong> en el primer inicio: el modelo de idioma de Apple (a través de iOS) y los modelos de separación de voces (alojados en Hugging Face) y, si traduces una reunión, los idiomas de traducción de Apple (a través de iOS). No contienen ningún dato sobre ti; como toda petición a Internet, exponen tu dirección IP al servidor que los sirve.</p>
     <h3>Compartir</h3>
-    <p>Cuando copias, compartes o envías una transcripción (portapapeles, correo, hoja para compartir hacia otra app como Claude, ChatGPT o Notas), tú eliges el destinatario. Se aplica entonces la política de privacidad de esa app.</p>
+    <p>Cuando copias, compartes o envías una transcripción, un resumen o el audio (portapapeles, correo, hoja para compartir hacia otra app como Claude, ChatGPT, Mensajes, WhatsApp o Notas), tú eliges el destinatario. Se aplica entonces la política de privacidad de esa app. Del mismo modo, las tareas que añades a Recordatorios y los eventos que creas en Calendario los gestionan esas apps de Apple (y se sincronizan según tus ajustes de iCloud).</p>
     <h3>Permisos</h3>
-    <ul><li><strong>Micrófono</strong>: para grabar tus reuniones, solo durante una grabación que tú inicias.</li></ul>
+    <ul>
+      <li><strong>Micrófono</strong>: para grabar tus reuniones, solo durante una grabación que tú inicias.</li>
+      <li><strong>Cámara</strong>: solo cuando tomas una foto durante una reunión.</li>
+      <li><strong>Face ID</strong>: si activas el bloqueo. La app solo recibe un sí o un no, nunca tu cara.</li>
+      <li><strong>Recordatorios</strong> y <strong>Calendario</strong>: solo cuando añades tareas o la próxima reunión.</li>
+    </ul>
     <h3>Menores</h3>
     <p>La app no está dirigida a menores y no recopila ningún dato, tampoco los suyos.</p>
 <div class="contact">¿Preguntas? Escribe a <a href="mailto:hello.countit@gmail.com">hello.countit@gmail.com</a>.</div>
